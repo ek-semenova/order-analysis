@@ -1,0 +1,4 @@
+2026-08-28 09:58:34,327 - INFO - order_10000.csv — успешно
+2026-08-28 09:58:34,441 - INFO - order_100000.csv — успешно
+2026-08-28 09:58:34,446 - ERROR - order_broken.csv: Error tokenizing data. C error: Expected 9 fields in line 4, saw 10
+
